@@ -107,3 +107,7 @@ for rid, desc, score in results:
 - The VSS extension is loaded automatically.
 - All code follows PEP 8, uses type hints, and is documented with docstrings.
 - For production, ensure the database file is secured and sensitive data is handled appropriately.
+
+## License
+
+Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE).
